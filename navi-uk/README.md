@@ -53,7 +53,7 @@ Fill these placeholders with the group's real details before submission:
 | [Rukesh Kahtri (20238069)] | [Developed the career and immigration resources section, including its guidance content and interactive resource guides.] |
 | [Shiva Raj (20244385)] | [Developed the home page and contact/safety section, including the demonstration report form.] |
 
-Shared Git repository: [Add the group's repository link]
+Shared Git repository: [COM109-CW2](https://github.com/Dias-24/COM109-CW2)
 
 
 
