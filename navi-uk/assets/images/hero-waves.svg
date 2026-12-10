@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="700" viewBox="0 0 1040 700" fill="none">
+  <defs>
+    <linearGradient id="a" x1="115" y1="75" x2="873" y2="649" gradientUnits="userSpaceOnUse"><stop stop-color="#eee6ff"/><stop offset=".55" stop-color="#e8f7ef"/><stop offset="1" stop-color="#f4f8d9"/></linearGradient>
+    <radialGradient id="b" cx="0" cy="0" r="1" gradientTransform="matrix(324 189 -151 258 706 181)" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#a)" d="M0 0h1040v700H0z"/><path fill="url(#b)" d="M0 0h1040v700H0z"/>
+  <path d="M1040 83C835 142 821 278 630 288c-160 8-195-87-355-42C138 280 114 408 0 419v281h1040V83Z" fill="#d7f56b" fill-opacity=".34"/>
+  <path d="M1040 358c-190-64-280-15-369 92-77 93-145 152-302 114C220 529 154 490 0 569v131h1040V358Z" fill="#bfa8fa" fill-opacity=".28"/>
+  <g fill="#fff" fill-opacity=".52"><circle cx="805" cy="112" r="4"/><circle cx="852" cy="141" r="3"/><circle cx="919" cy="103" r="5"/><circle cx="746" cy="204" r="3"/><circle cx="952" cy="224" r="3"/><circle cx="886" cy="279" r="4"/><circle cx="701" cy="89" r="3"/></g>
+</svg>

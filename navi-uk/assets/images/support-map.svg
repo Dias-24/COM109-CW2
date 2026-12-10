@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="550" viewBox="0 0 900 550" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative sample support network</title>
+  <desc id="desc">A decorative map-like network with sample support points in Belfast, Manchester, Birmingham and London, plus online support across the UK. It is not a real map or office directory.</desc>
+  <rect width="900" height="550" rx="28" fill="#f3efff"/>
+  <path d="M278 76c-48 11-88 48-95 96-7 47 23 59 19 98-3 35-36 49-30 88 6 42 45 55 70 90 19 26 17 49 48 60 30 11 70-9 91-31 25-26 26-62 56-79 31-17 63-3 91-26 25-21 12-52 32-75 21-23 57-19 82-39 26-22 25-58 4-84-25-31-66-23-91-49-23-24-17-64-49-81-33-18-69 4-101-3-34-8-55-37-89-40-20-2-34 8-38 22Z" fill="#fff" stroke="#ddd4f8" stroke-width="4"/>
+  <path d="m344 157 151 87 44 96 111 69M495 244l-47 76-93 83m184-63 46-126" stroke="#b8a4ec" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 15"/>
+  <g><circle cx="344" cy="157" r="17" fill="#7147d7"/><circle cx="344" cy="157" r="6" fill="#fff"/><circle cx="495" cy="244" r="17" fill="#7147d7"/><circle cx="495" cy="244" r="6" fill="#fff"/><circle cx="448" cy="320" r="17" fill="#7147d7"/><circle cx="448" cy="320" r="6" fill="#fff"/><circle cx="650" cy="409" r="17" fill="#7147d7"/><circle cx="650" cy="409" r="6" fill="#fff"/><circle cx="596" cy="118" r="17" fill="#4d9877"/><circle cx="596" cy="118" r="6" fill="#fff"/></g>
+  <g fill="#182135" font-family="Arial,sans-serif" font-size="18" font-weight="700"><text x="286" y="135">Belfast</text><text x="505" y="229">Manchester</text><text x="393" y="355">Birmingham</text><text x="663" y="416">London</text><text x="612" y="112">Online UK-wide</text></g>
+  <text x="40" y="500" fill="#69758a" font-family="Arial,sans-serif" font-size="14">Illustrative network only • sample service areas, not real offices • not to scale</text>
+</svg>
